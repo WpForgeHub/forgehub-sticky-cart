@@ -27,6 +27,14 @@ Instant sticky add-to-cart bar for WooCommerce product pages with mobile scroll 
 | Live Low-Stock Counter Badge | — | ✅ |
 | Scheduled WooCommerce Sale Countdown Timer | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Sticky Cart WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-sticky-cart` to `/wp-content/plugins/`.
