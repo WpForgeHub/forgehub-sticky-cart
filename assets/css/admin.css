@@ -1,0 +1,135 @@
+.wpfh-sc-wrap {
+	max-width: 1120px;
+}
+
+.wpfh-sc-topbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+	background: #0f172a;
+	color: #ffffff;
+	padding: 20px 24px;
+	border-radius: 12px;
+	margin: 16px 0 20px;
+}
+
+.wpfh-sc-topbar h1 {
+	color: #ffffff;
+	margin: 0 0 4px;
+	padding: 0;
+	font-size: 22px;
+	font-weight: 700;
+}
+
+.wpfh-sc-subtitle {
+	color: #cbd5e1;
+	margin: 0;
+	font-size: 13px;
+}
+
+.wpfh-sc-badges {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.wpfh-sc-badge {
+	background: #1e293b;
+	color: #f8fafc;
+	border: 1px solid #334155;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.wpfh-sc-badge-mode {
+	background: #c2410c;
+	border-color: #c2410c;
+	color: #ffffff;
+}
+
+.wpfh-sc-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+	gap: 20px;
+	margin-bottom: 20px;
+}
+
+.wpfh-sc-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 20px 24px;
+	margin-bottom: 20px;
+}
+
+.wpfh-sc-card h2 {
+	margin-top: 0;
+	color: #0f172a;
+	font-size: 16px;
+	border-bottom: 1px solid #e2e8f0;
+	padding-bottom: 10px;
+}
+
+.wpfh-sc-pro-card {
+	border-left: 4px solid #c2410c;
+}
+
+.wpfh-sc-preview-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 12px 18px;
+	border-radius: 8px;
+	gap: 12px;
+}
+
+.wpfh-sc-preview-left {
+	display: flex;
+	flex-direction: column;
+}
+
+.wpfh-sc-preview-title {
+	font-weight: 700;
+	font-size: 14px;
+}
+
+.wpfh-sc-preview-price {
+	font-size: 13px;
+	opacity: 0.92;
+}
+
+.wpfh-sc-preview-btn {
+	border: none;
+	border-radius: 6px;
+	padding: 9px 16px;
+	font-weight: 700;
+	font-size: 13px;
+	cursor: default;
+}
+
+.wpfh-sc-footer {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 10px;
+	padding: 12px 4px;
+	color: #334155;
+	font-size: 13px;
+	border-top: 1px solid #dcdcde;
+	margin-top: 12px;
+}
+
+.wpfh-sc-footer a {
+	color: #0f4c81;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.wpfh-sc-footer a:hover {
+	text-decoration: underline;
+}
